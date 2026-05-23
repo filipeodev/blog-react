@@ -1,0 +1,27 @@
+# Linguagens do Projeto
+*.js linguist-detectable=true
+*.jsx linguist-detectable=true
+*.mjs linguist-detectable=true
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+
+# Estilos
+*.css linguist-detectable=true
+
+# Configurações e Dados
+*.json linguist-detectable=true
+*.yaml linguist-detectable=true
+*.yml linguist-detectable=true
+
+# Prisma
+*.prisma linguist-detectable=true
+
+# Docker
+Dockerfile linguist-detectable=true
+docker-compose.yaml linguist-detectable=true
+
+# Markdown
+*.md linguist-detectable=true
+
+# End of line conversion
+* text=auto

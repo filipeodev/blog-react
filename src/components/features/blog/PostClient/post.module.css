@@ -1,0 +1,20 @@
+.topPost {
+    display: flex;
+    justify-content: space-between;
+}
+
+.buttonsModal {
+    margin-top: 20px;
+    display: flex;
+    justify-content: end;
+}
+
+.message {
+    background-color: #ff00006c;
+    color: #000000;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    margin-top: 20px;
+}

@@ -1,0 +1,13 @@
+.linkAside {
+    padding: 15px;
+    border: 1px #ccc solid;
+    border-radius: 10px;
+    background-color: #ffffff;
+    font-size: 17px;
+}
+
+.linkAside:hover {
+    background-color: #ccc;
+    color: white;
+    transition: 0.2s ease-in-out;;
+}

@@ -26,6 +26,9 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
+  background: linear-gradient(180deg, #ffffff 0%, #000000 100%);
+  margin: 0;
+  min-height: 100vh;
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -42,8 +45,29 @@ a {
   text-decoration: none;
 }
 
+.container {
+  display: flex;
+    flex-wrap: wrap;
+}
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
   }
+}
+
+.contentPage {
+  margin-left: 270px; /* 250px do menu + 20px de espaçamento interno */
+  padding: 20px;
+  width: calc(100% - 250px); /* Garante que o conteúdo ocupe o restante da tela */
+  width: 85%;
+  height: 100vh;
+  padding: 25px 135px;
+}
+
+.posts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px
 }

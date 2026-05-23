@@ -1,0 +1,33 @@
+.btn {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.success {
+    background-color: greenyellow;
+    color: rgb(0, 0, 0);
+}
+.success:hover {
+    background-color: #acff2f9a;
+}
+
+.danger {
+    background-color: red;
+    color: white;
+}
+
+.danger:hover {
+    background-color: #ff0000b7;
+}
+
+.info {
+    background-color: yellow;
+    color: rgb(0, 0, 0);
+}
+
+.info:hover {
+    background-color: #ffff009a;
+}
